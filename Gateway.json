@@ -122,17 +122,57 @@
     },
     "20": {
       "target": "1.0",
-      "desc": "1_LANE",
+      "desc": "Omr_1_LANE",
       "data_type": "Bool"
     },
     "21": {
       "target": "1.1",
-      "desc": "2_LANE",
+      "desc": "Omr_2_LANE",
       "data_type": "Bool"
     },
     "22": {
       "target": "1.2",
-      "desc": "3_LANE",
+      "desc": "Omr_3_LANE",
+      "data_type": "Bool"
+    },
+    "32": {
+      "target": "100.8",
+      "desc": "Omr_RED_LAMP",
+      "data_type": "Bool"
+    },
+    "33": {
+      "target": "100.9",
+      "desc": "Omr_YELLOW_LAMP",
+      "data_type": "Bool"
+    },
+    "34": {
+      "target": "100.10",
+      "desc": "Omr_GREEN_LAMP",
+      "data_type": "Bool"
+    },
+    "35": {
+      "target": "100.11",
+      "desc": "Omr_FEEDING_LAMP",
+      "data_type": "Bool"
+    },
+    "36": {
+      "target": "100.12",
+      "desc": "Omr_CURVED_LAMP",
+      "data_type": "Bool"
+    },
+    "37": {
+      "target": "100.13",
+      "desc": "INPUT_LAMP",
+      "data_type": "Bool"
+    },
+    "38": {
+      "target": "100.14",
+      "desc": "SCALE_LAMP",
+      "data_type": "Bool"
+    },
+    "39": {
+      "target": "100.15",
+      "desc": "OUT_LAMP",
       "data_type": "Bool"
     }
   },
