@@ -162,17 +162,22 @@
     },
     "37": {
       "target": "100.13",
-      "desc": "INPUT_LAMP",
+      "desc": "Omr_INPUT_LAMP",
       "data_type": "Bool"
     },
     "38": {
       "target": "100.14",
-      "desc": "SCALE_LAMP",
+      "desc": "Omr_SCALE_LAMP",
       "data_type": "Bool"
     },
     "39": {
       "target": "100.15",
-      "desc": "OUT_LAMP",
+      "desc": "Omr_OUT_LAMP",
+      "data_type": "Bool"
+    },
+    "40": {
+      "target": "101.0",
+      "desc": "Omr_SIREN",
       "data_type": "Bool"
     }
   },
@@ -190,6 +195,21 @@
     "3": {
       "target": "D3",
       "desc": "",
+      "data_type": "UInt16"
+    },
+    "4": {
+      "target": "D4",
+      "desc": "Omr_LOW_LIGHT_COUNT",
+      "data_type": "UInt16"
+    },
+    "5": {
+      "target": "D5",
+      "desc": "Omr_LOW_HEAVY_COUNT",
+      "data_type": "UInt16"
+    },
+    "6": {
+      "target": "D6",
+      "desc": "Omr_HIGH_HEAVY_COUNT",
       "data_type": "UInt16"
     }
   }

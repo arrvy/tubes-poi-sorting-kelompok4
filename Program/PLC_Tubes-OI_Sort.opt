@@ -223,7 +223,7 @@ BEGIN
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=97;
+   Yscroll:=101;
    Mag:=1;
    Extra:=
    BEGIN
@@ -252,7 +252,7 @@ BEGIN
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=81;
+   Yscroll:=30;
   END;
   nViews:=1;
  END;
@@ -268,7 +268,7 @@ BEGIN
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=23;
+   Yscroll:=7;
   END;
   nViews:=1;
  END;
