@@ -128,7 +128,7 @@ BEGIN
   Pos:="0 -2";
   Docking:=1;
   MRUDockID:=59420;
-  MRUDockPos:="0 -2 245 447";
+  MRUDockPos:="0 -2 162 447";
   MRUFloatStyle:=4;
   MRUFloatPos:="-2147483648 0";
   Style:=8084;
@@ -138,7 +138,7 @@ BEGIN
   PctWidth:="1000000";
   MRUFloat:="300 180";
   MRUHorzDock:="300 180";
-  MRUVertDock:="245 449";
+  MRUVertDock:="162 449";
   MRUDockingState:=0;
   DockingStyle:=61440;
   TypeID:=0;
@@ -181,15 +181,14 @@ BEGIN
  Item[2]:=12;
  Item[3]:=13;
  ItemCount:=4;
- Sumcheck:=43;
+ Sumcheck:=44;
  Selected:=17;
 END;
 Frame[0]:=
 BEGIN
- Max:=true;
- Norm:="0000 0000 1073 0422";
+ Norm:="0026 0026 0494 0334";
  Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Section1!Section1";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Data!Data";
  Type:=1;
  Views:=
  BEGIN
@@ -199,7 +198,23 @@ BEGIN
   nViews:=1;
  END;
 END;
-nFrames:=1;
+Frame[1]:=
+BEGIN
+ Max:=true;
+ Norm:="0000 0000 1073 0422";
+ Min:="-001 -001";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Main!Main";
+ Type:=1;
+ Views:=
+ BEGIN
+  View[0]:=
+  BEGIN
+   Yscroll:=22;
+  END;
+  nViews:=1;
+ END;
+END;
+nFrames:=2;
 WatchWindow:=
 BEGIN
  NumWatch:=3;

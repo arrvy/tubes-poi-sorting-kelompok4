@@ -1,0 +1,120 @@
+{
+  "mapping_0x": {
+    "4": {
+      "target": "0.00",
+      "desc": "START_PB",
+      "data_type": "Bool"
+    },
+    "5": {
+      "target": "0.01",
+      "desc": "NSTOP_PB",
+      "data_type": "Bool"
+    },
+    "6": {
+      "target": "0.02",
+      "desc": "NEMERG_PB",
+      "data_type": "Bool"
+    },
+    "7": {
+      "target": "0.03",
+      "desc": "RESET_PB",
+      "data_type": "Bool"
+    },
+    "8": {
+      "target": "0.04",
+      "desc": "LOW_SENSOR",
+      "data_type": "Bool"
+    },
+    "9": {
+      "target": "0.05",
+      "desc": "HIGH_SENSOR",
+      "data_type": "Bool"
+    },
+    "10": {
+      "target": "0.06",
+      "desc": "SCALE_STOP_SENSOR",
+      "data_type": "Bool"
+    },
+    "11": {
+      "target": "0.07",
+      "desc": "1_OUT_STOP_SENSOR",
+      "data_type": "Bool"
+    },
+    "12": {
+      "target": "0.08",
+      "desc": "2_OUT_STOP_SENSOR",
+      "data_type": "Bool"
+    },
+    "13": {
+      "target": "0.09",
+      "desc": "3_OUT_STOP_SENSOR",
+      "data_type": "Bool"
+    },
+    "14": {
+      "target": "0.10",
+      "desc": "1_BACK_LS",
+      "data_type": "Bool"
+    },
+    "15": {
+      "target": "0.11",
+      "desc": "2_BACK_LS",
+      "data_type": "Bool"
+    },
+    "16": {
+      "target": "0.12",
+      "desc": "3_BACK_LS",
+      "data_type": "Bool"
+    },
+    "17": {
+      "target": "0.13",
+      "desc": "1_FRONT_LS",
+      "data_type": "Bool"
+    },
+    "18": {
+      "target": "0.14",
+      "desc": "2_FRONT_LS",
+      "data_type": "Bool"
+    },
+    "19": {
+      "target": "0.15",
+      "desc": "3_FRONT_LS",
+      "data_type": "Bool"
+    },
+    "24": {
+      "target": "100.0",
+      "desc": "FEEDING_CONVEYOR",
+      "data_type": "Bool"
+    },
+    "25": {
+      "target": "100.1",
+      "desc": "CURVED-FEEDING_CONVEYOR",
+      "data_type": "Bool"
+    },
+    "26": {
+      "target": "100.2",
+      "desc": "INPUT_CONVEYOR",
+      "data_type": "Bool"
+    },
+    "27": {
+      "target": "100.3",
+      "desc": "SCALE_CONVEYOR_FORWARD",
+      "data_type": "Bool"
+    },
+    "28": {
+      "target": "100.4",
+      "desc": "PUSH_1",
+      "data_type": "Bool"
+    },
+    "29": {
+      "target": "100.5",
+      "desc": "PUSH_2",
+      "data_type": "Bool"
+    },
+    "30": {
+      "target": "100.6",
+      "desc": "PUSH_3",
+      "data_type": "Bool"
+    }
+  },
+  "mapping_4x": {}
+}
