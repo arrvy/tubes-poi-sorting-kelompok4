@@ -211,6 +211,11 @@
       "target": "D6",
       "desc": "Omr_HIGH_HEAVY_COUNT",
       "data_type": "UInt16"
+    },
+    "7": {
+      "target": "D11",
+      "desc": "WEIGHT_NORMALIZED",
+      "data_type": "UInt16"
     }
   }
 }
