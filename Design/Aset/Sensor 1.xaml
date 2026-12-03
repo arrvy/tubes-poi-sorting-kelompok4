@@ -1,0 +1,58 @@
+<Viewbox Stretch="Uniform" Width="64" Height="64" ToolTip="Sensor 1" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:s="clr-namespace:System;assembly=mscorlib">
+  <Viewbox.Tag>
+    <s:Int64>32604526</s:Int64>
+  </Viewbox.Tag>
+  <Canvas UseLayoutRounding="False" Name="Group_Sensor_1" Tag="#00000000,#FF008000,Original,0,None" LayoutTransform="Identity" Width="28.043" Height="112.5" HorizontalAlignment="Left" VerticalAlignment="Top">
+    <Canvas Name="Group_Pipe" Tag="#00000000,#FF008000,Original,0,None" Width="14.077" Height="112.5" Canvas.Left="6.984" Canvas.Top="-0.5">
+      <Path Data="M6.984,-0.5L21.061,-0.5 21.061,83.848 6.984,83.848z" Stretch="Fill" Width="14.077" Height="84.348" Canvas.Left="0" Canvas.Top="0">
+        <Path.Fill>
+          <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+            <LinearGradientBrush.GradientStops>
+              <GradientStop Color="#FF4C4C4C" Offset="0.01" />
+              <GradientStop Color="#FFF5F5F5" Offset="0.51" />
+              <GradientStop Color="#FF4C4C4C" Offset="1" />
+            </LinearGradientBrush.GradientStops>
+          </LinearGradientBrush>
+        </Path.Fill>
+      </Path>
+      <Path Data="M12.276,112L15.768,112 15.768,83.848 12.276,83.848z" Stretch="Fill" Width="3.492" Height="28.152" Canvas.Left="5.292" Canvas.Top="84.348">
+        <Path.Fill>
+          <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+            <LinearGradientBrush.GradientStops>
+              <GradientStop Color="#FF4C4C4C" Offset="0.01" />
+              <GradientStop Color="#FFF5F5F5" Offset="0.51" />
+              <GradientStop Color="#FF4C4C4C" Offset="1" />
+            </LinearGradientBrush.GradientStops>
+          </LinearGradientBrush>
+        </Path.Fill>
+      </Path>
+      <Path Data="M17.5684,112L10.4754,108.396 17.5684,104.905 8.6724,101.414 19.2574,97.924 8.6724,94.32 19.2574,90.829 6.9844,87.338 21.0604,83.848" Stretch="Fill" Stroke="#FF4C4C4C" StrokeThickness="0.25" Width="14.326" Height="28.402" Canvas.Left="-0.125" Canvas.Top="84.223" />
+    </Canvas>
+    <Canvas Name="Group_Sensor" Tag="#00000000,#FF008000,Original,0,None" Width="28.041" Height="19.37" Canvas.Left="0.002" Canvas.Top="8.171">
+      <Path Data="F1M0.002,22.248L28.043,22.248 28.043,27.541 0.002,27.541z" Stretch="Fill" Fill="#FF7F7F7F" Width="28.041" Height="5.293" Canvas.Left="0" Canvas.Top="14.077" />
+      <Path Data="F1M0.002,8.17100000000001L28.043,8.17100000000001 28.043,13.464 0.002,13.464z" Stretch="Fill" Fill="#FF7F7F7F" Width="28.041" Height="5.293" Canvas.Left="0" Canvas.Top="0" />
+      <Path Data="M5.182,8.17100000000001L22.75,8.17100000000001 22.75,13.464 5.182,13.464z" Stretch="Fill" Fill="#FFFFFFFF" Stroke="#FF4C4C4C" StrokeThickness="0.25" Width="17.818" Height="5.543" Canvas.Left="5.055" Canvas.Top="-0.125" />
+      <Path Data="M5.182,22.248L22.75,22.248 22.75,27.541 5.182,27.541z" Stretch="Fill" Fill="#FFFFFFFF" Stroke="#FF4C4C4C" StrokeThickness="0.25" Width="17.818" Height="5.543" Canvas.Left="5.055" Canvas.Top="13.952" />
+    </Canvas>
+    <Canvas Name="Group_" Tag="#00000000,#FF008000,Original,0,None" Width="14.077" Height="8.783" Canvas.Left="6.984" Canvas.Top="59.186">
+      <Path Data="M6.984,59.186L21.061,59.186 21.061,67.969 6.984,67.969z" Stretch="Fill" Stroke="#FF4C4C4C" StrokeThickness="0.25" Width="14.327" Height="9.033" Canvas.Left="-0.125" Canvas.Top="-0.125" />
+      <Path Data="M6.984,60.986L21.061,60.986 21.061,66.166 6.984,66.166z" Stretch="Fill" Stroke="#FF4C4C4C" StrokeThickness="0.25" Width="14.327" Height="5.43" Canvas.Left="-0.125" Canvas.Top="1.675" />
+      <Path Data="M6.984,62.676L21.061,62.676 21.061,64.479 6.984,64.479z" Stretch="Fill" Stroke="#FF4C4C4C" StrokeThickness="0.25" Width="14.327" Height="2.053" Canvas.Left="-0.125" Canvas.Top="3.365" />
+    </Canvas>
+    <Canvas Name="Group_Green_Part" Tag="#00000000,#FF008000,Original,0,None" Width="14.077" Height="12.273" Canvas.Left="6.984" Canvas.Top="69.771">
+      <Path Data="M6.984,69.771L21.061,69.771 21.061,82.044 6.984,82.044z" Stretch="Fill" Stroke="#FF4C4C4C" StrokeThickness="0.25" Width="14.327" Height="12.523" Canvas.Left="-0.125" Canvas.Top="-0.125">
+        <Path.Fill>
+          <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5">
+            <LinearGradientBrush.GradientStops>
+              <GradientStop Color="#FF00FF00" Offset="0.01" />
+              <GradientStop Color="#FFABFFCC" Offset="0.51" />
+              <GradientStop Color="#FF00FF00" Offset="1" />
+            </LinearGradientBrush.GradientStops>
+          </LinearGradientBrush>
+        </Path.Fill>
+      </Path>
+      <Path Data="M8.6729,78.5547L19.2579,78.5547" Stretch="Fill" Stroke="#FFFFFFFF" StrokeThickness="0.25" Width="10.835" Height="0.25" Canvas.Left="1.564" Canvas.Top="8.659" />
+      <Path Data="M8.6729,76.752L19.2579,76.752" Stretch="Fill" Stroke="#FFFFFFFF" StrokeThickness="0.25" Width="10.835" Height="0.25" Canvas.Left="1.564" Canvas.Top="6.856" />
+    </Canvas>
+  </Canvas>
+</Viewbox>

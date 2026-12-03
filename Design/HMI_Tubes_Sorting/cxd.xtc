@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<cxdconfig magnification="50" screentableexpand="true" currenthostkey="1" developermodehistory="notcreate">
+<cxdconfig magnification="100" screentableexpand="true" currenthostkey="1" developermodehistory="notcreate">
 	<errorcheckconfig>
 		<checkpartsplacedontouchpoint check="false">
 		</checkpartsplacedontouchpoint>
 	</errorcheckconfig>
 	<categorylist expand="true">
 		<item id="0000">
+		</item>
+		<item id="0001">
 		</item>
 	</categorylist>
 	<useasdefault>
