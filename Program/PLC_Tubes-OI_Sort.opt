@@ -54,7 +54,7 @@ BEGIN
   Pos:="1 5";
   Docking:=1;
   MRUDockID:=59422;
-  MRUDockPos:="1 5 1536 104";
+  MRUDockPos:="1 5 766 104";
   MRUFloatStyle:=4;
   MRUFloatPos:="-2147483648 0";
   Style:=36756;
@@ -63,7 +63,7 @@ BEGIN
   MDIChild:=0;
   PctWidth:="1000000";
   MRUFloat:="300 180";
-  MRUHorzDock:="1535 99";
+  MRUHorzDock:="765 99";
   MRUVertDock:="300 180";
   MRUDockingState:=0;
   DockingStyle:=61440;
@@ -128,7 +128,7 @@ BEGIN
   Pos:="0 -2";
   Docking:=1;
   MRUDockID:=59420;
-  MRUDockPos:="0 -2 236 528";
+  MRUDockPos:="0 -2 236 519";
   MRUFloatStyle:=4;
   MRUFloatPos:="-2147483648 0";
   Style:=8084;
@@ -138,7 +138,7 @@ BEGIN
   PctWidth:="1000000";
   MRUFloat:="300 180";
   MRUHorzDock:="300 180";
-  MRUVertDock:="236 530";
+  MRUVertDock:="236 521";
   MRUDockingState:=0;
   DockingStyle:=61440;
   TypeID:=0;
@@ -214,6 +214,35 @@ BEGIN
 END;
 Frame[1]:=
 BEGIN
+ Norm:="0000 0000 1073 0422";
+ Min:="-001 -001";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Main!Main";
+ Type:=1;
+ Views:=
+ BEGIN
+  View[0]:=
+  BEGIN
+  END;
+  nViews:=1;
+ END;
+END;
+Frame[2]:=
+BEGIN
+ Norm:="0104 0104 1242 0476";
+ Min:="-001 -001";
+ Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.To_HMI!To_HMI";
+ Type:=1;
+ Views:=
+ BEGIN
+  View[0]:=
+  BEGIN
+   Yscroll:=6;
+  END;
+  nViews:=1;
+ END;
+END;
+Frame[3]:=
+BEGIN
  Norm:="0078 0078 1316 0395";
  Min:="-001 -001";
  Path:="C:\Users\HP\Documents\Kuliah\SMT 5\Praktikum Otomasi Industri\Tugas Besar Praktikum Otomasi Industri\Program\PLC_Tubes-OI_Sort.cxp";
@@ -223,7 +252,6 @@ BEGIN
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=54;
    Mag:=1;
    Extra:=
    BEGIN
@@ -242,36 +270,6 @@ BEGIN
   nViews:=1;
  END;
 END;
-Frame[2]:=
-BEGIN
- Norm:="0104 0104 1242 0476";
- Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.To_HMI!To_HMI";
- Type:=1;
- Views:=
- BEGIN
-  View[0]:=
-  BEGIN
-   Yscroll:=1;
-  END;
-  nViews:=1;
- END;
-END;
-Frame[3]:=
-BEGIN
- Norm:="0000 0000 1073 0422";
- Min:="-001 -001";
- Access:="PROGRAM:NewProject.Resources.NewResource1.Programs.NewProgram1.Sections.Main!Main";
- Type:=1;
- Views:=
- BEGIN
-  View[0]:=
-  BEGIN
-   Yscroll:=12;
-  END;
-  nViews:=1;
- END;
-END;
 Frame[4]:=
 BEGIN
  Max:=true;
@@ -283,7 +281,8 @@ BEGIN
  BEGIN
   View[0]:=
   BEGIN
-   Yscroll:=62;
+   Xscroll:=3;
+   Yscroll:=26;
   END;
   nViews:=1;
  END;
