@@ -228,8 +228,13 @@
       "data_type": "UInt16"
     },
     "7": {
+      "target": "D7",
+      "desc": "Omr_BOX_COUNT",
+      "data_type": "UInt16"
+    },
+    "8": {
       "target": "D11",
-      "desc": "WEIGHT_NORMALIZED",
+      "desc": "Omr_WEIGHT_NORMALIZED",
       "data_type": "UInt16"
     }
   }
