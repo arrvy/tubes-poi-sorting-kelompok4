@@ -179,6 +179,21 @@
       "target": "101.0",
       "desc": "Omr_SIREN",
       "data_type": "Bool"
+    },
+    "41": {
+      "target": "101.1",
+      "desc": "Omr_TARGET_1_LAMP",
+      "data_type": "Bool"
+    },
+    "42": {
+      "target": "101.2",
+      "desc": "Omr_TARGET_2_LAMP",
+      "data_type": "Bool"
+    },
+    "43": {
+      "target": "101.3",
+      "desc": "Omr_TARGET_3_LAMP",
+      "data_type": "Bool"
     }
   },
   "mapping_4x": {
@@ -199,7 +214,7 @@
     },
     "4": {
       "target": "D4",
-      "desc": "Omr_LOW_LIGHT_COUNT",
+      "desc": "Omr_HIGH_HEAVY_COUNT",
       "data_type": "UInt16"
     },
     "5": {
@@ -209,7 +224,7 @@
     },
     "6": {
       "target": "D6",
-      "desc": "Omr_HIGH_HEAVY_COUNT",
+      "desc": "Omr_LOW_LIGHT_COUNT",
       "data_type": "UInt16"
     },
     "7": {

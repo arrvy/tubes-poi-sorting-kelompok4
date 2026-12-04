@@ -20,4 +20,12 @@
 		<lastopenedform index="0" type="screen">
 		</lastopenedform>
 	</lastopenedforms>
+	<searchconfig>
+		<historygrouptable>
+			<historygroup name="0">
+			</historygroup>
+		</historygrouptable>
+	</searchconfig>
+	<testrunconfig testrunmode="1" hostname="SERIALA">
+	</testrunconfig>
 </cxdconfig>
